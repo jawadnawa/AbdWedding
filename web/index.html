@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3eadb">
+  <meta name="description" content="دعوة لحفل خطوبة عبد الجبار وأميرته">
+  <title>دعوة خطوبة عبد الجبار وأميرته</title>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div id="intro" class="intro" hidden>
+    <video id="envelopeVideo" class="envelope" muted playsinline preload="metadata" poster="assets/images/envelope-poster.jpg" aria-hidden="true">
+      <source src="assets/video/envelope.mp4" type="video/mp4">
+    </video>
+    <button type="button" id="openInvitation" class="open-invitation">اضغط لفتح الدعوة <span aria-hidden="true">✧</span></button>
+    <button type="button" id="skipIntro" class="skip-intro">تخطي المقدمة</button>
+  </div>
+  <audio id="invitationMusic" preload="none" loop src="assets/audio/wedding-music.mp3"></audio>
+  <button type="button" id="musicToggle" class="music-toggle muted" hidden aria-label="تشغيل الموسيقى" aria-pressed="false" title="الموسيقى">
+    <span aria-hidden="true">♫</span><span class="music-state" aria-hidden="true"></span>
+  </button>
+  <main id="main" class="invitation">
+    <section class="hero" aria-labelledby="couple">
+      <div class="hero-border" aria-hidden="true"></div>
+      <img src="assets/images/flower-right.webp" class="floral floral-top" alt="">
+      <div class="hero-content">
+        <span class="monogram" aria-hidden="true">♡</span>
+        <p class="eyebrow">بسم الله الرحمن الرحيم</p>
+        <div class="ornament" aria-hidden="true">✧</div>
+        <p class="lead">يسعدنا دعوتكم لحضور حفل خطوبة</p>
+        <div class="families">
+          <div><strong>أبناء المرحوم إسماعيل الأيوبي</strong><span>ولدهم</span></div>
+          <div><strong>أبناء المرحوم نمر عكة</strong><span>أميرتهم</span></div>
+        </div>
+        <h1 id="couple">عبد الجبار <span>&amp;</span> أميرته</h1>
+        <p class="invitation-words">بكل الحب ندعوكم لمشاركة فرحتنا<br>تكتمل فرحتنا بحضوركم<br>ومشاركتكم أجمل بداياتنا</p>
+        <p class="date-line">الجمعة، 8 يناير 2027</p>
+        <a class="hero-link" href="#details">تفاصيل الدعوة <span aria-hidden="true">↓</span></a>
+      </div>
+      <img src="assets/images/flower-right.webp" class="floral floral-bottom" alt="">
+    </section>
+    <section id="details" class="section fade" aria-labelledby="details-title">
+      <div class="ornament" aria-hidden="true">✧</div>
+      <h2 id="details-title">احفظوا التاريخ</h2>
+      <div class="date-display" aria-label="الجمعة 8 يناير 2027">
+        <span>يناير</span><strong dir="ltr">8</strong><span dir="ltr">2027</span>
+      </div>
+      <div class="scratch-grid">
+        <article class="scratch-card">
+          <p class="detail-label">المكان</p>
+          <h3>ديوان آل الدويك</h3><p class="venue-address">المقابلين، دخلة دائرة الأراضي</p>
+          <canvas tabindex="0" role="button" aria-label="اكشف مكان الحفل" data-cover="امسح لتكتشف المكان"></canvas>
+        </article>
+        <article class="scratch-card">
+          <p class="detail-label">الوقت</p>
+          <h3>من الساعة 5 إلى 7 مساءً</h3>
+          <canvas tabindex="0" role="button" aria-label="اكشف وقت الحفل" data-cover="امسح لتكتشف الوقت"></canvas>
+        </article>
+      </div>
+      <p class="scratch-hint">امسح البطاقات للكشف عن التفاصيل أو اضغط عليها بلوحة المفاتيح.</p>
+      <a class="primary map-link" href="https://www.google.com/maps/search/?api=1&amp;query=31.9036666667%2C35.8950833333" target="_blank" rel="noopener noreferrer">فتح موقع الحفل على الخريطة <span aria-hidden="true">↗</span></a>
+    </section>
+    <section class="section countdown-section fade" aria-labelledby="countdown-title">
+      <div class="ornament" aria-hidden="true">✧</div>
+      <h2 id="countdown-title">العدّ التنازلي</h2>
+      <div class="countdown" dir="ltr">
+        <div><strong id="days">00</strong><span dir="rtl">يوم</span></div>
+        <div><strong id="hours">00</strong><span dir="rtl">ساعة</span></div>
+        <div><strong id="minutes">00</strong><span dir="rtl">دقيقة</span></div>
+        <div><strong id="seconds">00</strong><span dir="rtl">ثانية</span></div>
+      </div>
+      <p id="countdownMessage">حتى نلتقي بكم</p>
+    </section>
+    <footer>بوجودكم تكتمل فرحتنا <span aria-hidden="true">♡</span></footer>
+  </main>
+</body>
+</html>
